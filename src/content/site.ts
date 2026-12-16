@@ -33,7 +33,6 @@ export const logo = {
 export const legalLinks = [
   { href: "/orgaos-sociais/", label: "Órgãos Sociais" },
   { href: "/politica-de-privacidade/", label: "Política de Privacidade" },
-  { href: "/termos-e-condicoes/", label: "Termos e Condições" },
   { href: "/declaracao-de-acessibilidade/", label: "Declaração de Acessibilidade" },
 ] as const;
 
@@ -55,6 +54,24 @@ export const navItems = [
   { id: anchors.registration, label: "Inscrição" },
   { id: anchors.membership, label: "Sócios" },
 ] as const;
+
+/**
+ * Rotas e menu global (Conceito B). `home` é a página inicial.
+ * Quando existirem mais eventos, "Intensivamente" passa a "Eventos" (/eventos/).
+ */
+export const siteRoutes = {
+  home: "/",
+  event: "/eventos/intensivamente/",
+  membership: "/socios/",
+  governance: "/orgaos-sociais/",
+} as const;
+
+export const mainNav = [
+  { href: siteRoutes.event, label: "Intensivamente" },
+  { href: siteRoutes.governance, label: "Órgãos Sociais" },
+] as const;
+
+export const mainNavCta = { href: siteRoutes.membership, label: "Sê nosso sócio" } as const;
 
 export const metadataDefaults = {
   title: "AMIGE — Associação de Medicina Intensiva de Gaia e Espinho",

@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Ser sócio" };
 
 export default function SociosPage() {
   return (
-    <InstitutionalShell title={membershipPage.title} kicker="Adesão de sócios" homeHref="/concept-b/">
+    <InstitutionalShell title={membershipPage.title} kicker="Adesão de sócios">
       <section className={s.memberIntro} aria-label="Apresentação">
         <p className={s.memberLead}>{membershipPage.intro}</p>
       </section>

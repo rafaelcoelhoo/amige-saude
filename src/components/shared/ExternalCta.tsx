@@ -25,11 +25,15 @@ export function ExternalCta({ href, children, className, noteClassName, descript
   if (isPlaceholder(href)) {
     return (
       <span className={cx(noteClassName)} style={{ display: "inline-flex", flexDirection: "column", gap: "0.5rem" }}>
-        <span className={className} aria-disabled="true" data-disabled="true">
+        <button
+          type="button"
+          className={className}
+          aria-disabled="true"
+          data-disabled="true"
+        >
           {children}
           <ArrowIcon />
-        </span>
-        <span className="ph-tag">{href}</span>
+        </button>
       </span>
     );
   }

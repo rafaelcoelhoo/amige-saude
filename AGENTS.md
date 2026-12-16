@@ -22,7 +22,9 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - Comandos: `npm run dev` (desenvolvimento), `npm run build` (gera `out/`), `npm run typecheck`.
 - Conteúdo centralizado em `src/content/` (textos oficiais em `institutional.ts` e `governance.ts` — não reescrever). Placeholders em `src/content/placeholders.ts`; valores `[ASSIM]` são sinalizados automaticamente na UI.
 - Fonte do evento: PDF "Intensivamente_2027.pdf" (programa provisório) → `src/content/event.ts`. Nome oficial do evento: "Intensivamente".
-- Conceitos visuais em `src/concepts/{a,b,c}/` (um TSX + um CSS Module cada); componentes partilhados (Accordion, CopyIban, AnchorNav, ExternalCta, SiteFooter, SponsorGroups…) em `src/components/shared/`, estilizados via props `classes`.
+- Direção escolhida: Conceito B (`src/concepts/b/`). Home em `/`; páginas `/eventos/intensivamente/`, `/socios/`, `/orgaos-sociais/` e legais. Menu global em `src/components/site/SiteHeader.tsx` (itens em `mainNav`, `src/content/site.ts`).
+- Conceitos A e C e o seletor estão arquivados (não publicados) em `src/concepts/{a,c}/` e `src/archive/routes/`; não apagar.
+- Componentes partilhados (Accordion, CopyIban, AnchorNav, ExternalCta, SiteFooter, SponsorGroups…) em `src/components/shared/`, estilizados via props `classes`.
 - CSS Modules exigem seletores "puros" (com classe local); regras globais vão para `src/styles/globals.css`.
 - Logótipo oficial: `public/brand/amige-logo.png` — não alterar; em fundos escuros usar sobre área branca.
 - Paleta: navy `#0E4269`, vermelho logo `#E63336` (só grafismos/áreas grandes), vermelho texto/botões `#C8232C` (AA), azul `#3888B3`.

@@ -1,7 +1,7 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
-import { Logo } from "@/components/shared/Logo";
+import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/shared/SiteFooter";
+import { siteRoutes } from "@/content/site";
 import { barlow, barlowCondensed } from "@/styles/fonts";
 import s from "./institutional.module.css";
 
@@ -13,7 +13,7 @@ export function InstitutionalShell({
   children,
   title,
   kicker,
-  homeHref = "/",
+  homeHref = siteRoutes.home,
 }: {
   children: ReactNode;
   title: string;
@@ -22,15 +22,7 @@ export function InstitutionalShell({
 }) {
   return (
     <div className={`${s.root} ${barlow.variable} ${barlowCondensed.variable}`}>
-      <header className={s.header}>
-        <Link href={homeHref} className={s.brand}>
-          <Logo className={s.logo} priority />
-          <span className="sr-only">Página inicial</span>
-        </Link>
-        <Link href={homeHref} className={s.back}>
-          <span aria-hidden="true">←</span> Voltar à página inicial
-        </Link>
-      </header>
+      <SiteHeader />
       <main id="conteudo" tabIndex={-1} className={s.main}>
         <div className={s.pageHead}>
           {kicker && <p className={s.kicker}>{kicker}</p>}

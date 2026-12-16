@@ -1,0 +1,139 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  box-shadow: 0 1px 0 #c9d8e4;
+  font-family: var(--font-display), "Arial Narrow", var(--font-fallback);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.5rem max(clamp(1.25rem, 4vw, 3rem), calc((100% - 1320px) / 2));
+  border-bottom: 4px solid var(--amige-navy);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+}
+
+.logo {
+  height: 54px;
+  width: auto;
+}
+
+.toggle {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: var(--tap);
+  padding: 0 1rem;
+  background: var(--amige-navy);
+  color: #fff;
+  border: 0;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1.0625rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  padding: 0 0.9rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--amige-navy);
+  border-bottom: 3px solid transparent;
+}
+
+.link:hover,
+.link[aria-current="page"] {
+  border-bottom-color: var(--amige-red);
+}
+
+.link[aria-current="page"] {
+  font-weight: 700;
+}
+
+.ctaItem {
+  margin-left: 0.75rem;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.5rem 1.25rem;
+  background: var(--amige-red-text);
+  color: #fff;
+  border: 2px solid transparent;
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.cta:hover {
+  background: var(--amige-red-dark);
+}
+
+.cta[aria-current="page"] {
+  outline: 2px solid var(--amige-navy);
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .toggle {
+    display: inline-flex;
+  }
+  .nav {
+    position: relative;
+  }
+  .list {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 0.6rem);
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 16rem;
+    padding: 0.5rem;
+    background: #fff;
+    border: 2px solid var(--amige-navy);
+  }
+  .list[data-open="true"] {
+    display: flex;
+  }
+  .ctaItem {
+    margin: 0.5rem 0 0;
+  }
+  .cta {
+    width: 100%;
+  }
+  .logo {
+    height: 44px;
+  }
+}
