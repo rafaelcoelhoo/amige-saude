@@ -28,6 +28,6 @@ export const copy = {
   registrationIntro:
     "A inscrição no Intensivamente é feita através de um formulário online. O pagamento é efetuado por transferência bancária, com os dados indicados abaixo.",
   membershipIntro:
-    "Fazer parte da AMIGE é juntar-te a uma comunidade de profissionais que acredita na formação, na investigação e na partilha de conhecimento em medicina intensiva.",
+    "Ser sócio da AMIGE é fazer parte de uma comunidade de profissionais que partilham o interesse pela medicina intensiva e pela melhoria dos cuidados à pessoa em situação crítica.",
   membershipHow: "A adesão é feita através de um formulário online, separado da inscrição no evento.",
 } as const;

@@ -294,3 +294,140 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Página de sócios ---------- */
+
+.memberIntro {
+  padding: clamp(2.5rem, 5vw, 4rem) var(--pad-x) 0;
+}
+
+.memberLead {
+  max-width: 52rem;
+  font-size: clamp(1.375rem, 2.4vw, 2rem);
+  line-height: 1.35;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.benefits {
+  padding: clamp(2.5rem, 5vw, 4rem) var(--pad-x);
+}
+
+.benefitsTitle {
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  text-transform: uppercase;
+  color: var(--navy);
+  margin-bottom: 1.5rem;
+}
+
+.benefitList {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.benefit {
+  grid-column: span 2;
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  background: var(--tint);
+  border-top: 6px solid var(--navy);
+}
+
+.benefit:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.benefit:nth-child(even) {
+  border-top-color: var(--amige-red);
+}
+
+.benefit[data-lead="true"] {
+  background: var(--navy);
+  color: #fff;
+  border-top-color: var(--amige-red);
+}
+
+.benefitNo {
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: 2.5rem;
+  line-height: 1;
+  color: var(--amige-blue-text);
+}
+
+.benefit[data-lead="true"] .benefitNo {
+  color: #fff;
+}
+
+.benefit p {
+  font-size: 1.125rem;
+}
+
+.joinBand {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding: clamp(2.5rem, 5vw, 4rem) var(--pad-x);
+  background: var(--red);
+  color: #fff;
+}
+
+.joinTitle {
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.joinBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 48px;
+  padding: 0.7rem 1.4rem;
+  background: #fff;
+  color: var(--red);
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.joinBtn:hover {
+  background: var(--amige-navy-900);
+  color: #fff;
+}
+
+.joinBand :focus-visible {
+  outline-color: var(--focus-on-dark);
+}
+
+.joinBand :global(.ph-tag) {
+  color: #fff;
+}
+
+@media (max-width: 960px) {
+  .benefit,
+  .benefit:nth-child(-n + 2) {
+    grid-column: span 3;
+  }
+  .benefit:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .benefit,
+  .benefit:nth-child(-n + 2),
+  .benefit:last-child {
+    grid-column: 1 / -1;
+  }
+}

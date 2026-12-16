@@ -22,6 +22,7 @@ import {
 import { copy, forms, payment } from "@/content/forms";
 import { mission, values, vision } from "@/content/institutional";
 import { photos } from "@/content/media";
+import { membershipPage } from "@/content/membership";
 import { anchors, association } from "@/content/site";
 import { visibleSponsorCategories } from "@/content/sponsors";
 import { barlow, barlowCondensed } from "@/styles/fonts";
@@ -30,17 +31,6 @@ import s from "./conceptB.module.css";
 function Header() {
   return (
     <header className={s.header}>
-      <div className={s.utility}>
-        <p>Associação sem fins lucrativos · NIPC {association.nipc}</p>
-        <ul role="list" className={s.utilityLinks}>
-          <li>
-            <a href={`mailto:${association.email}`}>{association.email}</a>
-          </li>
-          <li>
-            <Link href="/orgaos-sociais/">Órgãos Sociais</Link>
-          </li>
-        </ul>
-      </div>
       <div className={s.headerBar}>
         <a href="#conteudo" className={s.brandLink}>
           <Logo className={s.headerLogo} priority />
@@ -138,7 +128,7 @@ function EventSection() {
   return (
     <section id={anchors.event} className={s.event} aria-labelledby="b-event-title">
       <div className={s.eventHead}>
-        <p className={s.tagLight}>Evento em destaque · {event.status}</p>
+        <p className={s.tagLight}>Evento em destaque</p>
         <h2 id="b-event-title" className={s.eventTitle}>
           <EventName dotsClassName={s.dots} />
         </h2>
@@ -239,10 +229,10 @@ function ProgramSection() {
           Programa e workshops
         </h2>
         <p className={s.sectionLead}>
-          {event.dateLabel} · {event.venue}. <strong>{event.status}.</strong>
+          {event.dateLabel} · {event.venue}.
         </p>
         <a href={event.programPdf.url} className={s.btnOutline} download>
-          Descarregar programa <span className="sr-only">provisório</span> (PDF, {event.programPdf.size})
+          Descarregar programa em PDF
         </a>
       </div>
 
@@ -464,11 +454,16 @@ function MembershipSection() {
           Faz parte da AMIGE
         </h2>
         <p className={s.memberLead}>{copy.membershipIntro}</p>
-        <p>{copy.membershipHow}</p>
         <p className={s.memberFact}>{memberFeeFact}</p>
-        <ExternalCta href={forms.membership.url} className={s.btnWhite} description={forms.membership.description}>
-          {forms.membership.label}
-        </ExternalCta>
+        <div className={s.ctaRow}>
+          <ExternalCta href={forms.membership.url} className={s.btnWhite} description={forms.membership.description}>
+            {forms.membership.label}
+          </ExternalCta>
+          <Link href={membershipPage.href} className={s.btnOutlineLight}>
+            Saber mais
+            <span className="sr-only"> sobre ser sócio da AMIGE</span>
+          </Link>
+        </div>
       </div>
       <figure className={s.memberFigure}>
         <Image

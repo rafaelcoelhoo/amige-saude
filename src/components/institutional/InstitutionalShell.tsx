@@ -9,15 +9,25 @@ import s from "./institutional.module.css";
  * Estrutura institucional neutra para páginas secundárias (órgãos sociais, páginas legais).
  * Usa a tipografia mais próxima do logótipo; será adaptada ao conceito escolhido.
  */
-export function InstitutionalShell({ children, title, kicker }: { children: ReactNode; title: string; kicker?: string }) {
+export function InstitutionalShell({
+  children,
+  title,
+  kicker,
+  homeHref = "/",
+}: {
+  children: ReactNode;
+  title: string;
+  kicker?: string;
+  homeHref?: string;
+}) {
   return (
     <div className={`${s.root} ${barlow.variable} ${barlowCondensed.variable}`}>
       <header className={s.header}>
-        <Link href="/" className={s.brand}>
+        <Link href={homeHref} className={s.brand}>
           <Logo className={s.logo} priority />
           <span className="sr-only">Página inicial</span>
         </Link>
-        <Link href="/" className={s.back}>
+        <Link href={homeHref} className={s.back}>
           <span aria-hidden="true">←</span> Voltar à página inicial
         </Link>
       </header>
@@ -29,7 +39,7 @@ export function InstitutionalShell({ children, title, kicker }: { children: Reac
         {children}
       </main>
       <SiteFooter
-        homeHref="/"
+        homeHref={homeHref}
         classes={{
           footer: s.footer,
           inner: s.footerInner,
