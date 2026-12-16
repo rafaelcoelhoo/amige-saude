@@ -1,4 +1,5 @@
 import { placeholders } from "./placeholders";
+import { withBase } from "@/lib/base-path";
 
 /**
  * Fonte: "Intensivamente_2027.pdf" — PROGRAMA PROVISÓRIO (AMIGE + SMIP ULSGE).
@@ -57,10 +58,10 @@ export const event = {
   objectives: placeholders.eventObjectives,
   targetAudience: placeholders.eventTargetAudience,
   /** PDF oficial fornecido (programa provisório). Validar se pode ser publicado. */
-  programPdf: { url: "/docs/intensivamente-2027-programa-provisorio.pdf", size: "474 KB" },
+  programPdf: { url: withBase("/docs/intensivamente-2027-programa-provisorio.pdf"), size: "474 KB" },
   image: {
-    poster: { src: "/images/intensivamente-cartaz.webp", width: 1086, height: 1448 },
-    knot: { src: "/images/intensivamente-no.webp", width: 1086, height: 720 },
+    poster: { src: withBase("/images/intensivamente-cartaz.webp"), width: 1086, height: 1448 },
+    knot: { src: withBase("/images/intensivamente-no.webp"), width: 1086, height: 720 },
     alt: "Ilustração do Intensivamente: cordas de várias cores entrelaçadas num nó, sobre fundo azul-noite.",
     background: "#010137",
   },

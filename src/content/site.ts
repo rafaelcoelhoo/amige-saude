@@ -1,3 +1,5 @@
+import { withBase } from "@/lib/base-path";
+
 export const association = {
   name: "Associação de Medicina Intensiva de Gaia e Espinho",
   shortName: "AMIGE",
@@ -24,7 +26,7 @@ export const association = {
 } as const;
 
 export const logo = {
-  src: "/brand/amige-logo.png",
+  src: withBase("/brand/amige-logo.png"),
   width: 652,
   height: 286,
   alt: "AMIGE — Associação de Medicina Intensiva de Gaia-Espinho",

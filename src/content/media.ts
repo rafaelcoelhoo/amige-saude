@@ -1,3 +1,5 @@
+import { withBase } from "@/lib/base-path";
+
 /**
  * Imagens utilizadas nos conceitos. Todas as fotografias são PLACEHOLDERS de banco de imagens
  * e devem ser substituídas por fotografias próprias ou ter a licença validada antes da publicação.
@@ -17,7 +19,7 @@ const pexels = (id: number) => `https://www.pexels.com/photo/${id}/`;
 
 export const photos = {
   trainingSession: {
-    src: "/images/formacao-sessao.webp",
+    src: withBase("/images/formacao-sessao.webp"),
     width: 1600,
     height: 1067,
     alt: "Profissionais de saúde numa sessão de formação prática, reunidos à volta de uma maca de simulação.",
@@ -27,7 +29,7 @@ export const photos = {
     status: "placeholder-validar-licenca",
   },
   simulation: {
-    src: "/images/formacao-simulacao.webp",
+    src: withBase("/images/formacao-simulacao.webp"),
     width: 1600,
     height: 1067,
     alt: "Enfermeira a praticar uma técnica num manequim de simulação durante uma formação.",
@@ -37,7 +39,7 @@ export const photos = {
     status: "placeholder-validar-licenca",
   },
   closeness: {
-    src: "/images/equipa-proximidade.webp",
+    src: withBase("/images/equipa-proximidade.webp"),
     width: 1600,
     height: 1067,
     alt: "Um médico e uma enfermeira conversam e sorriem num corredor.",
@@ -47,7 +49,7 @@ export const photos = {
     status: "placeholder-validar-licenca",
   },
   groupLearning: {
-    src: "/images/aprendizagem-grupo.webp",
+    src: withBase("/images/aprendizagem-grupo.webp"),
     width: 1600,
     height: 1067,
     alt: "Grupo de profissionais de saúde a aprender em conjunto com um modelo anatómico de treino.",
@@ -57,7 +59,7 @@ export const photos = {
     status: "placeholder-validar-licenca",
   },
   auditorium: {
-    src: "/images/auditorio.webp",
+    src: withBase("/images/auditorio.webp"),
     width: 1600,
     height: 1067,
     alt: "Plateia sentada num auditório a assistir a uma apresentação.",

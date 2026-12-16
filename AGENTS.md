@@ -28,3 +28,9 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - CSS Modules exigem seletores "puros" (com classe local); regras globais vão para `src/styles/globals.css`.
 - Logótipo oficial: `public/brand/amige-logo.png` — não alterar; em fundos escuros usar sobre área branca.
 - Paleta: navy `#0E4269`, vermelho logo `#E63336` (só grafismos/áreas grandes), vermelho texto/botões `#C8232C` (AA), azul `#3888B3`.
+
+## Publicação (GitHub Pages)
+- Workflow: `.github/workflows/deploy.yml` (push para `main` → typecheck → `next build` → deploy de `out/`).
+- No CI define-se `NEXT_PUBLIC_BASE_PATH=/<nome-do-repositório>`; localmente fica vazio. O Next aplica o `basePath` a `<Link>`, mas não a `<Image unoptimized>` nem a `<a href>` para ficheiros: usar `withBase()` de `src/lib/base-path.ts` para caminhos de `public/`.
+- Com domínio próprio, remover a variável do workflow (basePath vazio).
+- Para testar o modo Pages localmente: `NEXT_PUBLIC_BASE_PATH=/amige-saude npm run build` e servir `out/` numa pasta `amige-saude/`.

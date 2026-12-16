@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { visibleSponsorCategories, type Sponsor } from "@/content/sponsors";
 import type { Classes } from "./cx";
+import { withBase } from "@/lib/base-path";
 
 type Props = {
   classes?: Classes<"root" | "group" | "title" | "grid" | "item" | "logoBox" | "logo" | "name" | "link">;
@@ -11,7 +12,7 @@ function SponsorBody({ sponsor, classes }: { sponsor: Sponsor; classes: Props["c
   return sponsor.logo ? (
     <span className={classes.logoBox}>
       <Image
-        src={sponsor.logo.src}
+        src={withBase(sponsor.logo.src)}
         width={sponsor.logo.width}
         height={sponsor.logo.height}
         alt={sponsor.name}
