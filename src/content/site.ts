@@ -73,7 +73,7 @@ export const mainNav = [
   { href: siteRoutes.governance, label: "Órgãos Sociais" },
 ] as const;
 
-export const mainNavCta = { href: siteRoutes.membership, label: "Sê nosso sócio" } as const;
+export const mainNavCta = { href: siteRoutes.membership, label: "Seja nosso sócio" } as const;
 
 export const metadataDefaults = {
   title: "AMIGE — Associação de Medicina Intensiva de Gaia e Espinho",

@@ -8,7 +8,7 @@ export const forms = {
   },
   membership: {
     url: placeholders.membershipGoogleFormsUrl,
-    label: "Sê nosso sócio",
+    label: "Seja nosso sócio",
     description: "Formulário de adesão à AMIGE (Google Forms)",
   },
 } as const;

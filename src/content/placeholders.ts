@@ -4,11 +4,11 @@
  * pelos componentes: é sinalizado visualmente e os links não são ativados.
  */
 export const placeholders = {
-  eventGoogleFormsUrl: "[EVENT_GOOGLE_FORMS_URL]",
-  membershipGoogleFormsUrl: "[MEMBERSHIP_GOOGLE_FORMS_URL]",
-  iban: "[IBAN_PLACEHOLDER]",
-  accountHolder: "[ACCOUNT_HOLDER_PLACEHOLDER]",
-  paymentInstructions: "[PAYMENT_INSTRUCTIONS_PLACEHOLDER]",
+  eventGoogleFormsUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdutCvM7E67oEF1Bbya3rMV9CjRT_nBJLcOmnvdwY52cQDpKQ/viewform",
+  membershipGoogleFormsUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc7Jpn2MXiU7blFnkxWO1E1sBgPzTZkPB6G1T_Vre009CCFyQ/viewform",
+  iban: "PT50 0018 0003 6634 8699 0203 1",
+  accountHolder: "Associação Medicina Intensiva Gaia Espinho",
+  paymentInstructions: "Enviar comprovativo de transferência para geral@amige-saude.pt",
   eventDescription: "[EVENT_DESCRIPTION_PLACEHOLDER]",
   eventObjectives: "[EVENT_OBJECTIVES_PLACEHOLDER]",
   eventTargetAudience: "[EVENT_TARGET_AUDIENCE_PLACEHOLDER]",

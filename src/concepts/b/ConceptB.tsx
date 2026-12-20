@@ -27,7 +27,7 @@ function HeroSection() {
             Conhece o Intensivamente
           </Link>
           <a href={`#${anchors.membership}`} className={s.btnOutline}>
-            Sê nosso sócio
+            Seja nosso sócio
           </a>
         </div>
       </div>
