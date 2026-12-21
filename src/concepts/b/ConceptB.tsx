@@ -40,6 +40,7 @@ function HeroSection() {
           priority
           sizes="(min-width: 960px) 50vw, 100vw"
         />
+        {/* <span className={s.heroAiTag}>Imagem ilustrativa · gerada por IA</span> */}
         <Link href={siteRoutes.event} className={s.heroEvent}>
           <span className={s.heroEventTag}>Próximo evento</span>
           <span className={s.heroEventName}>
@@ -77,7 +78,7 @@ function MissionSection() {
             alt={photos.groupLearning.alt}
             sizes="(min-width: 960px) 30vw, 100vw"
           />
-          <figcaption className={s.caption}>Fotografia ilustrativa · {photos.groupLearning.credit}</figcaption>
+          <figcaption className={s.caption}>Imagem ilustrativa · gerada por IA</figcaption>
         </figure>
       </div>
     </section>
@@ -168,7 +169,7 @@ function MembershipSection() {
           alt={photos.closeness.alt}
           sizes="(min-width: 960px) 45vw, 100vw"
         />
-        <figcaption className={s.captionLight}>Fotografia ilustrativa · {photos.closeness.credit}</figcaption>
+        <figcaption className={s.captionLight}>Imagem ilustrativa · gerada por IA</figcaption>
       </figure>
     </section>
   );

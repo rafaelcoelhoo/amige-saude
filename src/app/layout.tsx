@@ -1,12 +1,25 @@
 import type { Metadata, Viewport } from "next";
 import { metadataDefaults } from "@/content/site";
 import { withBase } from "@/lib/base-path";
+import { defaultShareImage } from "@/lib/seo";
+import { absoluteUrl } from "@/lib/site-url";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
   title: { default: metadataDefaults.title, template: "%s — AMIGE" },
   description: metadataDefaults.description,
-  robots: { index: false, follow: false },
+  metadataBase: new URL(absoluteUrl("/")),
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    locale: "pt_PT",
+    siteName: "AMIGE",
+    title: metadataDefaults.title,
+    description: metadataDefaults.description,
+    url: "/", images: [defaultShareImage],
+  },
+  twitter: { card: "summary_large_image", title: metadataDefaults.title, description: metadataDefaults.description, images: [defaultShareImage.url] },
   icons: {
     icon: [
       { url: withBase("/images/favicon/favicon.ico"), sizes: "any" },

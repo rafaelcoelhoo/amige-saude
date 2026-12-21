@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { InstitutionalShell } from "@/components/institutional/InstitutionalShell";
 import s from "@/components/institutional/institutional.module.css";
 import { ExternalCta } from "@/components/shared/ExternalCta";
 import { forms } from "@/content/forms";
 import { membershipPage } from "@/content/membership";
 
-export const metadata: Metadata = { title: "Ser sócio" };
+export const metadata: Metadata = pageMetadata({ title: "Ser sócio", description: "Torne-se sócio da AMIGE e faça parte de uma comunidade de profissionais de medicina intensiva em Gaia e Espinho.", path: "/socios/" });
 
 export default function SociosPage() {
   return (

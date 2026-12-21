@@ -17,6 +17,8 @@ export const association = {
       "Rua Conceição Fernandes s/n",
       "4434-504 Vila Nova de Gaia",
     ],
+    mapsUrl:
+      "https://www.google.com/maps/place/Hospital+Eduardo+Santos+Silva+(ULSGE)/@41.1045687,-8.5925654,866m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd247b40d553fc63:0x88ba20cf3a2c1552!8m2!3d41.1045687!4d-8.5925654!16s%2Fg%2F1pp2x7ssb?hl=pt-PT",
   },
   email: "geral@amige-saude.pt",
   phones: [

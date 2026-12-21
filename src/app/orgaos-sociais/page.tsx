@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { InstitutionalShell } from "@/components/institutional/InstitutionalShell";
 import s from "@/components/institutional/institutional.module.css";
 import { governingBodies } from "@/content/governance";
 
-export const metadata: Metadata = { title: "Órgãos Sociais" };
+export const metadata: Metadata = pageMetadata({ title: "Órgãos Sociais", description: "Mesa da Assembleia Geral, Direção e Conselho Fiscal da Associação de Medicina Intensiva de Gaia e Espinho.", path: "/orgaos-sociais/" });
 
 export default function OrgaosSociaisPage() {
   return (

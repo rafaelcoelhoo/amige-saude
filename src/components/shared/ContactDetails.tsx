@@ -21,6 +21,19 @@ export function ContactDetails({ classes = {}, headingLevel = 3 }: Props) {
             </span>
           ))}
         </p>
+        <a
+          className={classes.link}
+          href={association.headquarters.mapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem" }}
+        >
+          Ver no Google Maps
+          <span className="sr-only"> — localização da sede (abre numa nova janela)</span>
+          <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 16 16" fill="none">
+            <path d="M5 3h8v8M13 3 3 13" stroke="currentColor" strokeWidth="1.8" />
+          </svg>
+        </a>
       </div>
       <div className={classes.group}>
         <H className={classes.label}>Contactos</H>

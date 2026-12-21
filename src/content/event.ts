@@ -49,7 +49,7 @@ export const event = {
   dayNumber: "19",
   monthYear: "fevereiro 2027",
   hours: "08h15 — 18h00",
-  venue: "Pavilhão Multi-Meios de Espinho",
+  venue: "Pavilhão Multimeios de Espinho",
   city: "Espinho",
   workshopsLabel: "Workshops a 18 e 20 de fevereiro",
   workshopsRange: "18 — 20 FEV",
@@ -299,7 +299,7 @@ export const workshops: Workshop[] = [
     time: "09h00–13h00",
     price: "25 €",
     capacity: "Máximo 40 participantes",
-    location: "Pavilhão Multi-Meios de Espinho",
+    location: "Pavilhão Multimeios de Espinho",
   },
   {
     id: "ws-nutricao",
@@ -309,7 +309,7 @@ export const workshops: Workshop[] = [
     time: "09h00–13h00",
     price: "25 €",
     capacity: "Máximo 50 participantes",
-    location: "Pavilhão Multi-Meios de Espinho",
+    location: "Pavilhão Multimeios de Espinho",
   },
   {
     id: "ws-reabilitacao",

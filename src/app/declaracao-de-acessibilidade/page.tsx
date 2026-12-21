@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { InstitutionalShell } from "@/components/institutional/InstitutionalShell";
 import s from "@/components/institutional/institutional.module.css";
 import { association } from "@/content/site";
 
-export const metadata: Metadata = { title: "Declaração de Acessibilidade" };
+export const metadata: Metadata = pageMetadata({ title: "Declaração de Acessibilidade", path: "/declaracao-de-acessibilidade/" });
 
 export default function Page() {
   return (

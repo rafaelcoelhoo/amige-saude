@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { InstitutionalShell } from "@/components/institutional/InstitutionalShell";
 import s from "@/components/institutional/institutional.module.css";
 import { association } from "@/content/site";
 
-export const metadata: Metadata = { title: "Política de Privacidade" };
+export const metadata: Metadata = pageMetadata({ title: "Política de Privacidade", path: "/politica-de-privacidade/" });
 
 export default function Page() {
   return (
