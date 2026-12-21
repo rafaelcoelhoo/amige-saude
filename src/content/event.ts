@@ -322,8 +322,6 @@ export const workshops: Workshop[] = [
   },
 ];
 
-export const workshopDetailsPlaceholder = placeholders.workshopDetails;
-
 export const organization = {
   organizers: ["Serviço de Medicina Intensiva Polivalente ULSGE", "AMIGE - Associação Medicina Intensiva Gaia Espinho"],
   president: "Dra. Paula Fernandes",

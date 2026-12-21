@@ -1,4 +1,4 @@
-import { panels, workshops, workshopDetailsPlaceholder, event } from "@/content/event";
+import { panels, workshops, event } from "@/content/event";
 import { Accordion } from "./Accordion";
 import type { Classes } from "./cx";
 
@@ -125,9 +125,6 @@ export function WorkshopAccordion({ classes, content: c = {}, headingLevel = 3, 
               </div>
             </dl>
             <p className={c.note}>{event.fees.note}</p>
-            <p className={c.note}>
-              Formadores e descrição: <span className="ph-tag">{workshopDetailsPlaceholder}</span>
-            </p>
           </>
         ),
       }))}

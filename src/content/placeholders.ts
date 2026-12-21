@@ -12,7 +12,6 @@ export const placeholders = {
   eventDescription: "[EVENT_DESCRIPTION_PLACEHOLDER]",
   eventObjectives: "[EVENT_OBJECTIVES_PLACEHOLDER]",
   eventTargetAudience: "[EVENT_TARGET_AUDIENCE_PLACEHOLDER]",
-  workshopDetails: "[WORKSHOP_DETAILS_PLACEHOLDER]",
   privacyPolicy: "[PRIVACY_POLICY_PLACEHOLDER]",
   termsAndConditions: "[TERMS_AND_CONDITIONS_PLACEHOLDER]",
   accessibilityStatement: "[ACCESSIBILITY_STATEMENT_PLACEHOLDER]",
