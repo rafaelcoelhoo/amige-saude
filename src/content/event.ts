@@ -42,7 +42,7 @@ export const event = {
   nameSuffix: "...",
   edition: "I Reunião Inter-Unidades de Cuidados Críticos da ULSGE",
   tagline: ["Different units. Different languages.", "One shared purpose. One critical care team."],
-  status: "Programa provisório",
+  status: "Programa oficial",
   dateLabel: "19 de fevereiro de 2027",
   dateShort: "19 FEV 2027",
   dateISO: "2027-02-19",

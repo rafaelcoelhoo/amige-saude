@@ -78,26 +78,6 @@ function EventSection() {
         </div>
       </div>
 
-      <dl className={s.eventPending}>
-        <div>
-          <dt>Descrição</dt>
-          <dd>
-            <Value value={event.description} />
-          </dd>
-        </div>
-        <div>
-          <dt>Objetivos</dt>
-          <dd>
-            <Value value={event.objectives} />
-          </dd>
-        </div>
-        <div>
-          <dt>Público-alvo</dt>
-          <dd>
-            <Value value={event.targetAudience} />
-          </dd>
-        </div>
-      </dl>
     </section>
   );
 }
