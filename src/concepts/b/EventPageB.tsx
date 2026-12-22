@@ -236,12 +236,12 @@ function ProgramSection() {
       </div>
 
       <div className={s.committees}>
-        <h3 className={s.blockHeading}>Organização</h3>
+        <h2 className={s.blockHeading}>Organização</h2>
         <div className={s.committeeGrid}>
           <div>
-            <p className={s.metaLabel}>Presidente</p>
+            <h3 className={s.metaLabel}>Presidente</h3>
             <p className={s.committeeLead}>{organization.president}</p>
-            <p className={s.metaLabel}>Organização</p>
+            <h3 className={s.metaLabel}>Organização</h3>
             <ul role="list">
               {organization.organizers.map((o) => (
                 <li key={o}>{o}</li>
@@ -249,7 +249,7 @@ function ProgramSection() {
             </ul>
           </div>
           <div>
-            <p className={s.metaLabel}>Comissão Científica</p>
+            <h3 className={s.metaLabel}>Comissão Científica</h3>
             <ul role="list" className={s.nameCols}>
               {organization.scientificCommittee.map((n) => (
                 <li key={n}>{n}</li>
@@ -257,7 +257,7 @@ function ProgramSection() {
             </ul>
           </div>
           <div>
-            <p className={s.metaLabel}>Comissão Organizadora</p>
+            <h3 className={s.metaLabel}>Comissão Organizadora</h3>
             <ul role="list" className={s.nameCols}>
               {organization.organizingCommittee.map((n) => (
                 <li key={n}>{n}</li>

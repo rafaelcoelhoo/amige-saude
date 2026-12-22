@@ -58,7 +58,7 @@ export const event = {
   objectives: placeholders.eventObjectives,
   targetAudience: placeholders.eventTargetAudience,
   /** PDF oficial fornecido (programa provisório). Validar se pode ser publicado. */
-  programPdf: { url: withBase("/docs/intensivamente-2027-programa-provisorio.pdf"), size: "474 KB" },
+  programPdf: { url: withBase("/docs/intensivamente-2027-programa-provisorio.pdf"), size: "500 KB" },
   image: {
     poster: { src: withBase("/images/intensivamente-cartaz.webp"), width: 1086, height: 1448 },
     knot: { src: withBase("/images/intensivamente-no.webp"), width: 1086, height: 720 },
@@ -79,9 +79,9 @@ export const event = {
 export const schedule: ScheduleItem[] = [
   { time: "08h15", label: "Receção e acolhimento", kind: "logistics" },
   { time: "08h45", label: "Sessão de abertura", kind: "logistics" },
-  { time: "09h00–10h30", label: "Heart Under Pressure", panelId: "painel-01", kind: "panel" },
-  { time: "10h30–11h00", label: "Coffee break", kind: "break" },
-  { time: "11h00–12h15", label: "Brain on the Edge", panelId: "painel-02", kind: "panel" },
+  { time: "09h00–10h15", label: "Brain on the Edge", panelId: "painel-01", kind: "panel" },
+  { time: "10h15–10h45", label: "Intervalo", kind: "break" },
+  { time: "10h45–12h15", label: "Heart Under Pressure", panelId: "painel-02", kind: "panel" },
   { time: "12h15–12h45", label: "The Human Factor", detail: "Prof. Dr. Roberto Roncon", kind: "plenary" },
   { time: "12h45–14h00", label: "Almoço", kind: "break" },
   { time: "14h00–15h15", label: "Too Sick for Recovery?", panelId: "painel-03", kind: "panel" },
@@ -96,43 +96,7 @@ export const panels: Panel[] = [
   {
     id: "painel-01",
     number: "01",
-    time: "09h00–10h30",
-    title: "Heart Under Pressure",
-    question: "When the heart fails, who takes the lead?",
-    moderators: ["Prof. Dr. Roberto Roncon", "Dra. Paula Fernandes"],
-    accent: { onLight: "#0B7A80", onDark: "#3DD6DC" },
-    talks: [
-      {
-        number: "01",
-        title: "Shock alert: are we ready?",
-        speaker: "Dra. Marisa Silva",
-        summary: "O olhar do Cardiologista: choque cardiogénico, uma resposta diferenciada e multidisciplinar.",
-      },
-      {
-        number: "02",
-        title: "After heart surgery: does the intensivist make a difference?",
-        speaker: "Prof. Dr. Paulo Neves",
-        summary:
-          "Do lado da Cirurgia Cardiotorácica: o contributo do intensivista no pós-operatório de cirurgia cardíaca.",
-      },
-      {
-        number: "03",
-        title: "One patient, one journey.",
-        speaker: "Dra. Diana Aguiar",
-        summary: "A visão do Intensivista: articular equipas, unidades e decisões nos cuidados críticos cardíacos.",
-      },
-      {
-        number: "04",
-        title: "One patient, different teams.",
-        speaker: "Enf.ª Raquel Coelho",
-        summary: "Pela Enfermagem: o mesmo doente, diferentes equipas e unidades — a continuidade de cuidados.",
-      },
-    ],
-  },
-  {
-    id: "painel-02",
-    number: "02",
-    time: "11h00–12h15",
+    time: "09h00–10h15",
     title: "Brain on the Edge",
     question: "When every second matters, are we ready?",
     moderators: ["Prof. Dra. Elisabete Monteiro", "Enf. Domingos Malta"],
@@ -166,12 +130,48 @@ export const panels: Panel[] = [
     ],
   },
   {
+    id: "painel-02",
+    number: "02",
+    time: "10h45–12h15",
+    title: "Heart Under Pressure",
+    question: "When the heart fails, who takes the lead?",
+    moderators: ["Prof. Dr. Roberto Roncon", "Dra. Paula Fernandes"],
+    accent: { onLight: "#0B7A80", onDark: "#3DD6DC" },
+    talks: [
+      {
+        number: "01",
+        title: "Shock alert: are we ready?",
+        speaker: "Dra. Marisa Silva",
+        summary: "O olhar do Cardiologista: choque cardiogénico, uma resposta diferenciada e multidisciplinar.",
+      },
+      {
+        number: "02",
+        title: "After heart surgery: does the intensivist make a difference?",
+        speaker: "Prof. Dr. Paulo Neves",
+        summary:
+          "Do lado da Cirurgia Cardiotorácica: o contributo do intensivista no pós-operatório de cirurgia cardíaca.",
+      },
+      {
+        number: "03",
+        title: "One patient, one journey.",
+        speaker: "Dra. Diana Aguiar",
+        summary: "A visão do Intensivista: articular equipas, unidades e decisões nos cuidados críticos cardíacos.",
+      },
+      {
+        number: "04",
+        title: "One patient, different teams.",
+        speaker: "Enf.ª Raquel Coelho",
+        summary: "Pela Enfermagem: o mesmo doente, diferentes equipas e unidades — a continuidade de cuidados.",
+      },
+    ],
+  },
+  {
     id: "painel-03",
     number: "03",
     time: "14h00–15h15",
     title: "Too Sick for Recovery?",
     question: "Between the OR and the ICU: who really needs critical care?",
-    moderators: ["Dra. Ana Margarida Fernandes", "Enf. Daniel Valente"],
+    moderators: ["Dra. Carla Bentes", "Enf. Daniel Valente"],
     accent: { onLight: "#7A2DC0", onDark: "#B98CFF" },
     talks: [
       {
@@ -250,7 +250,7 @@ export const plenaries = [
     kind: "Keynote",
     subtitle: "When technical skills are not enough.",
     description: "Liderança sob pressão, segurança psicológica e comunicação em equipas críticas",
-    speaker: "Prof. Dr. Roberto Roncon",
+    speaker: "Apresentação: Dra. Ana Margarida Fernandes · Preleção: Prof. Dr. Roberto Roncon",
     questions: [
       "Como liderar uma equipa quando a situação clínica se deteriora em segundos?",
       "Como transformar situações críticas, incidentes e quase-incidentes em aprendizagem coletiva?",
@@ -318,6 +318,7 @@ export const workshops: Workshop[] = [
     phase: "Pós-congresso",
     time: "09h00–13h00",
     price: "25 €",
+    capacity: "Máximo 20 participantes",
     location: "SMIP",
   },
 ];

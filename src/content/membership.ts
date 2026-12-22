@@ -12,4 +12,10 @@ export const membershipPage = {
     "Propor e desenvolver iniciativas que contribuam para o desenvolvimento da medicina intensiva.",
     "Ter voz nas decisões da associação, participando nas assembleias gerais e na eleição dos órgãos sociais, nos termos dos estatutos.",
   ],
+  feesTitle: "Valores de inscrição",
+  fees: [
+    { label: "Joia de inscrição", value: "10,00 €", note: "pagamento único" },
+    { label: "Quota anual", value: "5,00 €", note: "por ano" },
+    { label: "Total a pagar no momento da inscrição", value: "15,00 €", note: "joia + primeira quota", total: true },
+  ],
 } as const;

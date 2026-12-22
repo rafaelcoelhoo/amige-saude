@@ -102,6 +102,10 @@
   margin-top: 0;
 }
 
+.committeeGrid h3.metaLabel {
+  margin-top: 0;
+}
+
 .tag,
 .tagLight,
 .tagOnRed,

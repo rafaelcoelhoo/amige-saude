@@ -330,6 +330,58 @@
   font-size: 1.125rem;
 }
 
+.fees {
+  padding: 0 var(--pad-x) clamp(2.5rem, 5vw, 4rem);
+}
+
+.feeList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.fee {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  background: var(--tint);
+  border-top: 6px solid var(--navy);
+}
+
+.fee[data-total="true"] {
+  background: var(--navy);
+  color: #fff;
+  border-top-color: var(--amige-red);
+}
+
+.feeLabel {
+  font-size: 1.125rem;
+}
+
+.feeValue {
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: 2.5rem;
+  line-height: 1;
+  color: var(--navy);
+}
+
+.fee[data-total="true"] .feeValue {
+  color: #fff;
+}
+
+.feeNote {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 640px) {
+  .feeList {
+    grid-template-columns: 1fr;
+  }
+}
+
 .joinBand {
   display: grid;
   justify-items: start;

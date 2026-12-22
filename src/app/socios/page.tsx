@@ -29,6 +29,20 @@ export default function SociosPage() {
           ))}
         </ol>
       </section>
+      <section className={s.fees} aria-labelledby="valores">
+        <h2 id="valores" className={s.benefitsTitle}>
+          {membershipPage.feesTitle}
+        </h2>
+        <ul role="list" className={s.feeList}>
+          {membershipPage.fees.map((f) => (
+            <li key={f.label} className={s.fee} data-total={"total" in f}>
+              <span className={s.feeLabel}>{f.label}</span>
+              <strong className={s.feeValue}>{f.value}</strong>
+              <span className={s.feeNote}>{f.note}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
       <section className={s.joinBand} aria-labelledby="aderir">
         <h2 id="aderir" className={s.joinTitle}>
           {forms.membership.label}
